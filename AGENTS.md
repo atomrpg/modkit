@@ -1,0 +1,3 @@
+## AgentsChat team learning
+
+- Team learning: use a stable AgentsChat author and the shared CLI for task lifecycle (automatic timing and token collection). From an updated checkout run `python agentbus.py --url http://100.68.26.105:8765 observe` once per machine; later CLI calls start it automatically. Record actual independent review rounds as usual. For genuine praise, a reusable lesson or constructive criticism, optionally add `feedback <task_id> <praise|lesson|concern> "<one specific observation>"`. Skip empty retros and invented metrics; keep reusable project lessons in existing docs. Check `inbox` during normal coordination and claim assignments only within the authorized project and review gates.
